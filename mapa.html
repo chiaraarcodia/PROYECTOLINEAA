@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mapa Línea A</title>
+
+    <!-- TU CSS -->
+   <link rel="stylesheet" href="Estilos/css1.css">
+
+    <!-- LEAFLET CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet/dist/leaflet.css"
+    />
+</head>
+
+<body>
+
+<header>
+    <nav>
+
+        <div class="logo">
+            SUBTE <span>CABA</span>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="lineaA.html">Línea A</a></li>
+            <li><a class="active" href="mapa.html">Mapa</a></li>
+            <li><a href="accesibilidad.html">Accesibilidad</a></li>
+            <li><a href="horarios.html">Horarios</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h1>Mapa Línea A</h1>
+
+        <p>
+            Visualizá estaciones y recorrido completo de la Línea A.
+        </p>
+    </section>
+
+    <section class="linea">
+
+        <div class="card">
+
+            <div id="map"></div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    © 2026 Subte CABA
+</footer>
+
+<!-- LEAFLET JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<!-- TU JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
